@@ -64,7 +64,7 @@ Before you get started, follow these requirements
 - Find the database [hungryme_desktop/database/hungryme_desktop.sql](./database/hungryme_desktop.sql)
 - Create a database named `hungryme` in your localhost (phpMyAdmin)
 - Import the `hungryme_desktop.sql` file to the `hungryme` database
-- Open project [hungryme_desktop.csproj](./hungryme_desktop.csproj) or solution [hungryme_desktop.sln](./hungryme_desktop.sln) with Visual Studio
+- Open project [hungryme_desktop.csproj](./hungryme_desktop/hungryme_desktop.csproj) or solution [hungryme_desktop.sln](./hungryme_desktop.sln) with Visual Studio
 - Clean the solution (or project) and rebuild
 
 ## 🛠️ Guide to Fix Missing References and Package Issues
